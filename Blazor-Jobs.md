@@ -5,3 +5,5 @@ Here is a list of links for Blazor Job Offers
 * [Frontend Blazor Developer](https://www.linkedin.com/jobs/view/3460526892)
 * [.NET Developer](https://www.linkedin.com/jobs/view/3450193091)
 * [Software Engineer / Front-End Web Developer](https://www.linkedin.com/jobs/view/3413214772)
+* [Web Developer (Consultant)](https://www.linkedin.com/jobs/view/3046950939)
+* [Senior .NET Developer/Greenfield Development](https://www.linkedin.com/jobs/view/3452709464)
