@@ -14,3 +14,4 @@ Here is a list of links for Blazor Job Offers
 * [.Net Developer with Blazor](https://www.linkedin.com/jobs/view/3462390580)
 * [Software Engineer (Blazor/C#/Azure)](https://www.linkedin.com/jobs/view/3462705289)
 * [.Net Developer / Blazor](https://www.linkedin.com/jobs/view/3457696897)
+* [Mid. .Net Developer (8558)](https://www.linkedin.com/jobs/view/3482045429)
